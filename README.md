@@ -34,3 +34,10 @@ Without Hevy credentials the app shows made-up sample data.
 Built with Next.js, React, TypeScript and iron-session.
 
 See [TESTING.md](TESTING.md) and [PRIVACY.md](PRIVACY.md).
+
+## Screenshots
+Taken with the built-in sample data.
+
+| This week | Muscles | Setup |
+| --- | --- | --- |
+| ![This week](screenshots/1-this-week.png) | ![Muscles](screenshots/2-muscles.png) | ![Setup](screenshots/3-setup.png) |
