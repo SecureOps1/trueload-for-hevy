@@ -6,6 +6,11 @@ Live app: https://trueload-for-hevy.vercel.app
 
 TrueLoad is an independent add-on for Hevy. It is not sponsored or endorsed by Hevy. It only reads from Hevy and never writes. It is not medical advice.
 
+## Launch video
+[![Watch the 2-minute launch video](video/poster.jpg)](video/trueload-launch.mp4)
+
+Uses real app screens with made-up sample data.
+
 ## What it does
 - **True load:** adds the empty bar or sled weight you set, and counts both dumbbells (you can switch this per exercise)
 - **This week:** a seven-day chart of logged weight and true load, without warm-up sets
